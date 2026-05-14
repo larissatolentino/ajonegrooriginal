@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alma Chilota | Ajo Negro Chilote</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script type="text/javascript">
+
+function googleTranslateElementInit() {
+
+new google.translate.TranslateElement({
+
+pageLanguage:'es',
+includedLanguages:'es,pt,en',
+autoDisplay:false
+
+},'google_translate_element');
+
+}
+
+function changeLanguage(lang){
+
+let select = document.querySelector(".goog-te-combo");
+
+if(select){
+
+select.value = lang;
+select.dispatchEvent(new Event("change"));
+
+}
+
+}
+
+</script>
+
+<script type="text/javascript"
+src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+
+<style>
+
+:root{
+
+--ouro:#D49A3D;
+--bege:#e2be84;
+--bege-claro:#f4e4c4;
+--marrom:#6d4a16;
+--preto:#111111;
+--texto:#2d1b00;
+--texto-claro:#fffaf2;
+--transicao:0.3s ease;
+
+}
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:var(--bege);
+color:var(--texto);
+line-height:1.7;
+top:0 !important;
+
+}
+
+.goog-te-banner-frame.skiptranslate{
+
+display:none !important;
+
+}
+
+#google_translate_element{
+
+display:none;
+
+}
+
+header{
+
+background:rgba(145,105,22,0.95);
+padding:18px 6%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+backdrop-filter:blur(10px);
+border-bottom:2px solid var(--ouro);
+flex-wrap:wrap;
+gap:20px;
+
+}
+
+.logo{
+
+font-size:1.7rem;
+font-weight:bold;
+letter-spacing:3px;
+color:white;
+
+}
+
+.logo span{
+
+color:#ffe7b3;
+
+}
+
+.language-bar{
+
+display:flex;
+gap:12px;
+align-items:center;
+
+}
+
+.flag-link img{
+
+width:58px;
+height:58px;
+border-radius:50%;
+border:2px solid white;
+object-fit:cover;
+transition:0.3s ease;
+
+}
+
+.flag-link img:hover{
+
+transform:scale(1.12);
+box-shadow:0 0 20px rgba(255,215,0,0.8);
+
+}
+
+.nav-btn{
+
+background:rgb(117,94,33);
+border:1px solid var(--ouro);
+padding:12px 25px;
+border-radius:10px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+
+}
+
+.nav-btn:hover{
+
+background:var(--ouro);
+color:black;
+
+}
+
+.hero{
+
+height:92vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.65)),
+url('https://gastronomiacarioca.zonasul.com.br/wp-content/uploads/2020/08/alho_negro_zona_sul-1024x683.jpg');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+}
+
+.badge{
+
+background:var(--ouro);
+padding:8px 22px;
+border-radius:40px;
+font-weight:bold;
+color:black;
+margin-bottom:20px;
+
+}
+
+.hero h1{
+
+font-size:5rem;
+color:white;
+max-width:900px;
+line-height:1.1;
+margin-bottom:20px;
+text-transform:uppercase;
+
+}
+
+.hero h1 span{
+
+color:#ffd47c;
+
+}
+
+.hero p{
+
+max-width:700px;
+font-size:1.2rem;
+color:#f2f2f2;
+margin-bottom:35px;
+
+}
+
+.btn-cta{
+
+background:var(--ouro);
+color:black;
+padding:18px 40px;
+border:none;
+border-radius:10px;
+font-weight:bold;
+font-size:1rem;
+cursor:pointer;
+transition:0.3s ease;
+
+}
+
+.btn-cta:hover{
+
+transform:translateY(-5px);
+box-shadow:0 10px 30px rgba(212,154,61,0.4);
+
+}
+
+section{
+
+padding:100px 8%;
+
+}
+
+.section-title{
+
+text-align:center;
+margin-bottom:70px;
+
+}
+
+.section-title h2{
+
+font-size:3rem;
+color:var(--marrom);
+margin-bottom:15px;
+
+}
+
+.section-title p{
+
+max-width:750px;
+margin:auto;
+font-size:1.1rem;
+color:#5f4823;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,248,235,0.95);
+padding:35px;
+border-radius:22px;
+border:1px solid rgba(212,154,61,0.25);
+transition:0.3s ease;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.12);
+
+}
+
+.card i{
+
+font-size:2.4rem;
+color:var(--ouro);
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+font-size:1.6rem;
+margin-bottom:15px;
+color:var(--marrom);
+
+}
+
+.card p{
+
+color:#5e4b2f;
+
+}
+
+.split{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+
+}
+
+.split img{
+
+width:100%;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+border:2px solid rgba(212,154,61,0.3);
+
+}
+
+.split-text h2{
+
+font-size:3rem;
+color:var(--marrom);
+margin-bottom:20px;
+
+}
+
+.split-text p{
+
+margin-bottom:20px;
+font-size:1.08rem;
+color:#4f3c1e;
+
+}
+
+.timeline{
+
+display:grid;
+gap:30px;
+
+}
+
+.timeline-item{
+
+background:rgba(255,248,235,0.95);
+padding:35px;
+border-left:5px solid var(--ouro);
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+
+}
+
+.timeline-item h3{
+
+color:var(--marrom);
+margin-bottom:12px;
+font-size:1.5rem;
+
+}
+
+.timeline-item p{
+
+color:#5c4523;
+
+}
+
+.produtos{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:35px;
+
+}
+
+.produto{
+
+background:rgba(255,248,235,0.95);
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,0.1);
+transition:0.3s ease;
+
+}
+
+.produto:hover{
+
+transform:translateY(-10px);
+
+}
+
+.produto img{
+
+width:100%;
+height:280px;
+object-fit:cover;
+
+}
+
+.produto-info{
+
+padding:30px;
+
+}
+
+.produto-info h3{
+
+font-size:1.9rem;
+margin-bottom:15px;
+color:var(--marrom);
+
+}
+
+.produto-info p{
+
+margin-bottom:20px;
+color:#5b4726;
+
+}
+
+.preco{
+
+font-size:1.6rem;
+font-weight:bold;
+color:var(--ouro);
+display:block;
+margin-bottom:20px;
+
+}
+
+footer{
+
+background:#6a5731;
+padding:80px 8% 30px;
+color:white;
+
+}
+
+.footer-grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+margin-bottom:50px;
+
+}
+
+.footer-logo{
+
+font-size:1.6rem;
+font-weight:bold;
+margin-bottom:20px;
+
+}
+
+.footer-logo span{
+
+color:#ffd27a;
+
+}
+
+.footer-socials a{
+
+display:flex;
+align-items:center;
+gap:10px;
+margin-bottom:15px;
+text-decoration:none;
+color:white;
+transition:0.3s;
+
+}
+
+.footer-socials a:hover{
+
+color:#ffe1a3;
+
+}
+
+.footer-socials i{
+
+color:#ffd27a;
+
+}
+
+#checkout-modal{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+background:rgba(0,0,0,0.7);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:99999;
+padding:20px;
+
+}
+
+.checkout-box{
+
+background:#fff6e7;
+width:100%;
+max-width:550px;
+padding:40px;
+border-radius:25px;
+position:relative;
+border:2px solid var(--ouro);
+
+}
+
+.checkout-box h2{
+
+text-align:center;
+color:var(--marrom);
+font-size:2rem;
+margin-bottom:10px;
+
+}
+
+.checkout-box p{
+
+text-align:center;
+margin-bottom:30px;
+color:#5d4722;
+
+}
+
+.checkout-form{
+
+display:grid;
+gap:18px;
+
+}
+
+.checkout-form input{
+
+padding:16px;
+border:none;
+background:#f3e0b8;
+border-radius:10px;
+color:black;
+outline:none;
+
+}
+
+.btn-finalizar{
+
+background:var(--ouro);
+border:none;
+padding:16px;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+
+}
+
+.close-modal{
+
+position:absolute;
+top:15px;
+right:18px;
+background:none;
+border:none;
+font-size:1.5rem;
+cursor:pointer;
+color:black;
+
+}
+
+@media(max-width:900px){
+
+.split{
+
+grid-template-columns:1fr;
+
+}
+
+.hero h1{
+
+font-size:3rem;
+
+}
+
+header{
+
+justify-content:center;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="google_translate_element"></div>
+
+<header>
+
+<div class="logo">
+ALMA <span>CHILOTA</span>
+</div>
+
+<div class="language-bar">
+
+<a href="#" onclick="changeLanguage('es')" class="flag-link">
+<img src="https://flagcdn.com/w160/cl.png" alt="Chile">
+</a>
+
+<a href="#" onclick="changeLanguage('pt')" class="flag-link">
+<img src="https://flagcdn.com/w160/br.png">
+</a>
+
+<a href="#" onclick="changeLanguage('en')" class="flag-link">
+<img src="https://flagcdn.com/w160/us.png">
+</a>
+
+</div>
+
+<button onclick="document.getElementById('produtos').scrollIntoView({behavior:'smooth'})" class="nav-btn">
+TIENDA PREMIUM
+</button>
+
+</header>
+
+<section class="hero">
+
+<div class="badge">
+EXPORTACIÓN GOURMET CHILE → BRASIL
+</div>
+
+<h1>
+El auténtico <span>Ajo Negro Chilote</span>
+</h1>
+
+<p>
+Una experiencia gastronómica premium nacida en la mística Isla de Chiloé,
+fusionando salud, sofisticación y alta cocina.
+</p>
+
+<button class="btn-cta"
+onclick="document.getElementById('produtos').scrollIntoView({behavior:'smooth'})">
+Ver Colección Gourmet
+</button>
+
+</section>
+
+<section>
+
+<div class="section-title">
+
+<h2>
+Nuestra Esencia
+</h2>
+
+<p>
+Una marca inspirada en la riqueza natural de Chiloé y la sofisticación de la alta gastronomía.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<i class="fa-solid fa-bullseye"></i>
+
+<h3>
+Misión
+</h3>
+
+<p>
+Ir más allá de la comida común y ofrecer experiencias gastronómicas que despierten todos los sentidos.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-eye"></i>
+
+<h3>
+Visión
+</h3>
+
+<p>
+Transformar la manera en que las personas disfrutan sus alimentos,
+llevando el gourmet chilote al mercado internacional.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-gem"></i>
+
+<h3>
+Valores
+</h3>
+
+<p>
+Respetamos el proceso natural de maduración del ajo y valoramos enseñar
+a nuestros clientes a transformar comidas simples en platos sofisticados.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="split">
+
+<div>
+<img src="https://images.tcdn.com.br/img/img_prod/1074239/alho_negro_premium_descascado_100g_1_2_f244254853eb43887bba09a9beec831d.jpg">
+</div>
+
+<div class="split-text">
+
+<h2>
+¿Quiénes Somos?
+</h2>
+
+<p>
+Somos una empresa nacida de la colaboración académica y profesional entre Duoc UC Chile
+y aliados estratégicos en Brasil.
+</p>
+
+<p>
+Nuestra misión es elevar productos locales a estándares internacionales de lujo gastronómico.
+</p>
+
+<p>
+Nos define la pasión por la salud, la sofisticación gourmet y el respeto por las raíces de Chiloé.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+
+<h2>
+Historia del Producto
+</h2>
+
+<p>
+Desde la mística Isla de Chiloé hasta las mesas gourmet de Brasil.
+</p>
+
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h3>
+La Origen
+</h3>
+
+<p>
+Todo nace en Chiloé, hogar del famoso ajo gigante chilote.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>
+La Transformación
+</h3>
+
+<p>
+Aplicamos una maduración lenta con temperatura y humedad controladas,
+activando la reacción de Maillard.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>
+El Resultado
+</h3>
+
+<p>
+El ajo se transforma en un manjar oscuro, suave y sofisticado,
+con notas balsámicas y dulces.
+</p>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>
+La Firma Gourmet
+</h3>
+
+<p>
+Así nace Alma Chilota,
+fusionando tradición, lujo y gastronomía premium.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="produtos">
+
+<div class="section-title">
+
+<h2>
+Colección Gourmet
+</h2>
+
+<p>
+Productos premium elaborados artesanalmente.
+</p>
+
+</div>
+
+<div class="produtos">
+
+<div class="produto">
+
+<img src="https://images.tcdn.com.br/img/img_prod/1074239/alho_negro_premium_descascado_100g_1_2_f244254853eb43887bba09a9beec831d.jpg">
+
+<div class="produto-info">
+
+<h3>
+Pasta de Ajo Negro
+</h3>
+
+<p>
+El concentrado gourmet definitivo.
+100% natural y listo para usar.
+</p>
+
+<span class="preco">
+$35,00
+</span>
+
+<button class="btn-cta" onclick="abrirCheckout()">
+Comprar Ahora
+</button>
+
+</div>
+
+</div>
+
+<div class="produto">
+
+<img src="https://http2.mlstatic.com/D_NQ_NP_718973-MLB109514410494_042026-O.webp">
+
+<div class="produto-info">
+
+<h3>
+Diente de Ajo Negro
+</h3>
+
+<p>
+Textura suave, sabor dulce y alto contenido antioxidante.
+</p>
+
+<span class="preco">
+$39,90
+</span>
+
+<button class="btn-cta" onclick="abrirCheckout()">
+Comprar Ahora
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="section-title">
+
+<h2>
+Canales de Venta
+</h2>
+
+<p>
+Una estrategia diseñada para el público gourmet brasileño.
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<i class="fa-solid fa-store"></i>
+
+<h3>
+Tiendas Gourmet
+</h3>
+
+<p>
+Delicatessen, tiendas naturales y carnicerías premium.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-utensils"></i>
+
+<h3>
+Restaurantes
+</h3>
+
+<p>
+Venta directa a chefs y restaurantes de alta cocina.
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-globe"></i>
+
+<h3>
+Internet
+</h3>
+
+<p>
+Marketplace, Mercado Livre y clubes de vinos premium.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="split">
+
+<div class="split-text">
+
+<h2>
+Estrategia de Marketing
+</h2>
+
+<p>
+Nuestra estrategia combina visual sofisticado,
+experiencia gourmet y presencia digital premium.
+</p>
+
+<p>
+Instagram y Facebook serán utilizados para destacar
+la exclusividad, el tamaño gigante y el aspecto gourmet del producto.
+</p>
+
+<p>
+También trabajaremos con influenciadores del área gastronómica y nutricional.
+</p>
+
+</div>
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1400&auto=format&fit=crop">
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<div class="footer-logo">
+ALMA <span>CHILOTA</span>
+</div>
+
+<p style="color:#f3e7c8;">
+Alta gastronomía inspirada en la riqueza natural de Chiloé.
+</p>
+
+</div>
+
+<div class="footer-socials">
+
+<h3 style="margin-bottom:20px;">
+Síguenos
+</h3>
+
+<a href="https://www.instagram.com/almachilota.co?igsh=ZGV1ZXFhcTFzZ2w4&utm_source=qr" target="_blank">
+<i class="fab fa-instagram"></i>
+Instagram @almachilota.co
+</a>
+
+<a href="#">
+<i class="fab fa-tiktok"></i>
+TikTok @almachilota
+</a>
+
+<a href="#">
+<i class="fab fa-facebook"></i>
+Facebook Alma Chilota
+</a>
+
+</div>
+
+<div>
+
+<h3 style="margin-bottom:20px;">
+Formatos
+</h3>
+
+<p>
+• Pasta Gourmet 100g
+</p>
+
+<p>
+• Diente Premium
+</p>
+
+<p>
+• Frascos de vidrio premium
+</p>
+
+</div>
+
+</div>
+
+<p style="text-align:center; margin-top:20px; color:#f3e7c8;">
+© 2026 Alma Chilota • Proyecto Académico Duoc UC Chile
+</p>
+
+</footer>
+
+<section id="checkout-modal">
+
+<div class="checkout-box">
+
+<button class="close-modal" onclick="fecharCheckout()">
+✕
+</button>
+
+<h2>
+Finalizar Compra
+</h2>
+
+<p>
+Preencha seus dados para continuar
+</p>
+
+<form class="checkout-form">
+
+<input type="text" placeholder="Nome Completo">
+
+<input type="tel" placeholder="Telefone">
+
+<input type="date">
+
+<input type="text" placeholder="Cidade">
+
+<input type="text" placeholder="Estado">
+
+<input type="text" placeholder="CEP">
+
+<button type="submit" class="btn-finalizar">
+Continuar Compra
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<script>
+
+function abrirCheckout(){
+
+document.getElementById("checkout-modal").style.display="flex";
+
+}
+
+function fecharCheckout(){
+
+document.getElementById("checkout-modal").style.display="none";
+
+}
+
+</script>
+
+</body>
+
+</html>
